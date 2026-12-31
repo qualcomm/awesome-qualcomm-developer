@@ -869,5 +869,33 @@
             "Edge AI & IoT",
             "Hackathon"
         ]
+    },
+    {
+        "name": "TriDrake",
+        "link": "https://github.com/kylezhu88/TriDrake",
+        "description": "TriDrake is an open-source C++ inference engine for Windows on Arm. It uses the NPU, GPU and CPU together to run Qwen4-35B-A3B locally on Snapdragon X2 Elite Extreme laptops.",
+        "author": "kylezhu88",
+        "lastUpdated": "2026-12-31",
+        "stars": 12,
+        "language": "C++",
+        "tags": [
+            "Snapdragon X2 Elite Extreme",
+            "Windows on Arm",
+            "Qwen4",
+            "LLM",
+            "NPU",
+            "GPU",
+            "CPU",
+            "Speculative decoding"
+        ],
+        "platforms": [
+            "Snapdragon Compute"
+        ],
+        "categories": [
+            "AI & Machine Learning",
+            "Inference",
+            "Language Models",
+            "On-device AI"
+        ]
     }
 ]
